@@ -1,0 +1,14 @@
+Problem 2
+
+1.	O (1) because i<15.
+2.	O(n) because i<n.
+3.	O(n^2) because there are two loops, and j is under the n. Each loop is O(n) and two loops are n^2
+4.	O(log n) because loop stop when i >= n, and I *=2. 
+5.	O(log log) because i =i*i
+
+Problem 3
+1. Asymptotic analysis is more useful because it evaluates an algorithm under the same input-size conditions while ignoring differences in hardware, software, and testing environment.
+2. If the data set is not sorted, Binary Search may choose the wrong side after comparing the target with the middle element.
+3. Insertion Sort is a better choice because it requires fewer movements when the array is nearly sorted.
+4. Selection Sort requires fewer movements because Insertion Sort may need to shift many elements during each insertion. That is why Selection Sort usually has fewer memory writes.
+
